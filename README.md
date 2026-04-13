@@ -1,33 +1,150 @@
-# Unity Project Setup
+# 🧩 Rangogram: Indian Logic Puzzle 🇮🇳
 
-## Description
-This project is a Unity3D-based game setup tool designed to streamline development by automating the creation of folders, downloading essential scripts, and managing Unity packages.
+## 🎮 Description
 
-## Features
-- Auto-create project structure (Scripts, Materials, Prefabs, etc.).
-- Download essential Unity C# scripts from a remote repository.
-- Automatically download a `.gitignore` file for Unity projects.
-- Manage Unity package dependencies (add/remove packages).
-- Generate a `README.md` file with basic project information.
+**Rangogram** is a relaxing and visually rich **Nonogram (Picross) puzzle game** inspired by Indian art, culture, and heritage. Solve logic puzzles to reveal beautiful pixel art such as rangoli designs, monuments, wildlife, and traditional patterns.
 
-## Gameplay
-Provide a brief explanation of the game mechanics.
+Built with Unity3D, this project combines classic puzzle mechanics with a unique Indian aesthetic to deliver an engaging and culturally immersive experience.
 
-## PlantUML Diagrams
+---
+
+## ✨ Features
+
+- 🧠 Classic Nonogram / Picross gameplay
+- 🇮🇳 India-themed puzzles (Rangoli, Monuments, Wildlife, Festivals)
+- 🎨 Beautiful UI inspired by Indian mandala and patterns
+- 📅 Daily challenges with rewards
+- 🪙 Coins, hints, and progression system
+- 🎯 Multiple difficulty levels (Easy → Hard)
+- 🔊 Ambient Indian-style audio (tabla, flute, bells)
+- 📱 Optimized for mobile devices
+
+---
+
+## 🕹️ Gameplay
+
+- Each puzzle consists of a grid with **row and column clues**.
+- Fill the correct cells based on clues to reveal hidden artwork.
+- Use:
+  - ✏️ Fill mode to mark correct cells
+  - ❌ Cross mode to eliminate wrong cells
+
+- Complete puzzles to earn **coins, stars, and unlock new levels**.
+
+---
+
+## 🗺️ Game Progression
+
+Travel across India through themed worlds:
+
+- 🪔 Diwali Festival
+- 🐅 Wildlife India
+- 🛕 Indian Monuments
+- 🌾 Village Life
+
+Each world contains unique puzzles and increasing difficulty.
+
+---
+
+## 🧱 Project Structure
+
+```bash
+Assets/
+  Scripts/
+    Core/
+    Domain/
+    Application/
+    Infrastructure/
+    Presentation/
+  Prefabs/
+  Materials/
+  UI/
+  Resources/
+    Levels/
+```
+
+---
+
+## ⚙️ Features for Developers
+
+- Modular architecture (MVC + Service Layer)
+- JSON-based level system
+- Auto clue generation system
+- Scalable UI system (Grid + Dynamic Layout)
+- Easy to extend with new puzzles and themes
+
+---
+
+## 📊 PlantUML Diagrams
+
 ### Class Diagram
+
 ![Class Diagram](out/PlantUml/include/include.svg)
 ![Class Diagram](out/PlantUml/include/include.png)
 
-## Screenshots
-<!-- ![Screenshot 2](screenshots/screenshot2.png) -->
+---
 
-## Development
-This project is developed using Unity3D and C#. Contributions are welcome, including bug fixes, feature enhancements, and optimizations.
+## 📸 Screenshots
 
-## Credits
-This game remake is created by Developer Name.
+<!-- Add your game screenshots here -->
 
-## Feedback
-If you have any feedback, suggestions, or bug reports, please open an issue on GitHub or contact us directly.
+<!-- ![Gameplay](screenshots/gameplay.png) -->
 
-Prepare for liftoff and enjoy your journey to the International Space Station! 🚀
+---
+
+## 🛠️ Development
+
+- Engine: Unity 2021+ (URP compatible)
+- Language: C#
+- Platform: Android (iOS support possible)
+
+---
+
+## 🚀 Getting Started
+
+1. Clone the repository
+2. Open project in Unity Hub
+3. Load main scene
+4. Press ▶ Play
+
+---
+
+## 🤝 Contributions
+
+Contributions are welcome!
+
+- Bug fixes 🐛
+- New features 🚀
+- UI improvements 🎨
+- Performance optimizations ⚡
+
+---
+
+## 👨‍💻 Credits
+
+Developed by **Avinash Yadav**
+(Unity Game Developer)
+
+---
+
+## 💬 Feedback
+
+If you have suggestions or issues:
+
+- Open a GitHub issue
+- Share feedback for improvements
+
+---
+
+## 🎯 Future Plans
+
+- Multiplayer puzzle mode 👀
+- Festival events (Holi, Diwali)
+- More Indian art styles (Warli, Madhubani)
+- Cloud save system
+
+---
+
+✨ _Relax, think, and reveal the beauty of India—one puzzle at a time._
+
+---
